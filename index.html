@@ -3,23 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Henergy Oil &amp; Gas</title>
-<meta name="description" content="Henergy Oil & Gas LLC is an independent, owner-run oil producer based in Benton, Louisiana, with wells in Caddo Parish. Landowners, royalty owners and vendors can send a message here.">
+<title>Henergy Oil &amp; Gas | Independent Oil Producer in Benton, Louisiana</title>
+<meta name="description" content="Owner-run independent oil producer in Benton, Louisiana, with wells in Caddo Parish. Landowners, royalty owners and vendors can reach us here.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Henergy Oil &amp; Gas">
+<meta property="og:title" content="Henergy Oil &amp; Gas | Independent Oil Producer in Benton, Louisiana">
+<meta property="og:description" content="Owner-run independent oil producer in Benton, Louisiana, with wells in Caddo Parish. Landowners, royalty owners and vendors can reach us here.">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#121212">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preload" href="assets/fonts/barlow-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
 <link rel="icon" href="assets/logo-drop.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Henergy Oil & Gas LLC","alternateName":"Henergy Oil & Gas","description":"Independent, owner-run oil producer with wells in Caddo Parish, Louisiana.","foundingDate":"2018","address":{"@type":"PostalAddress","addressLocality":"Benton","addressRegion":"LA","addressCountry":"US"},"areaServed":{"@type":"AdministrativeArea","name":"Caddo Parish, Louisiana"}}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="rail"><div class="wrap">
 <a class="mark" href="index.html" aria-label="Henergy Oil and Gas, home"><img src="assets/logo-drop.png" alt="" width="120" height="170"><span><b>HENERGY</b><i>Oil &amp; Gas</i></span></a>
-<nav aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="about.html">About</a></li><li><a href="operations.html">Operations</a></li><li><a href="landowners.html">Landowners</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+<nav aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="about.html">About</a></li><li><a href="operations.html">Operations</a></li><li><a href="landowners.html">Landowners</a></li><li><a class="cta" href="contact.html">Contact</a></li></ul></nav>
 </div></header>
 <main id="main">
 <section class="paint door" aria-labelledby="pt">
-<div class="window"><img src="assets/photos/pumpjack-flag-wide.jpg" alt="A Henergy pumpjack under an American flag, pines behind it" width="1600" height="938" fetchpriority="high"></div>
+<div class="window"><img src="assets/photos/pumpjack-flag-wide.jpg" srcset="assets/photos/pumpjack-flag-wide-800.jpg 800w, assets/photos/pumpjack-flag-wide.jpg 1600w" sizes="100vw" alt="A Henergy pumpjack under an American flag, pines behind it" width="1600" height="938" fetchpriority="high"></div>
 <div class="wrap grid">
 <div class="lettering">
 <h1 id="pt" class="name">Henergy<span class="and">Oil &amp; Gas</span></h1>
@@ -34,18 +43,28 @@
 <input type="hidden" name="form-name" value="contact">
 <h2 id="h-h">Send us a message</h2>
 <p>Landowners, royalty owners, buyers and vendors: tell us what you need and we'll get back to you.</p>
-<p class="hp"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
+<p class="hp" aria-hidden="true"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
 <div class="field"><label for="h-name">Your name</label><input id="h-name" name="name" autocomplete="name" required><span class="err">Please tell us your name.</span></div>
 <div class="field"><label for="h-reach">Phone or email</label><input id="h-reach" name="reach" autocomplete="email" required><span class="err">We need a phone number or email to reply.</span></div>
 <div class="field"><label for="h-topic">What's it about?</label><select id="h-topic" name="topic">
-<option>Landowner or royalty question</option><option>Change of address or ownership</option><option>Buyer or vendor</option><option>Something else</option></select></div>
-<div class="field"><label for="h-msg">Message</label><textarea id="h-msg" name="message" required></textarea><span class="err">Please add a short message.</span></div>
+<option>Landowner or royalty question</option><option>Change of address or ownership</option><option>Question about a well or lease</option><option>Buyer or vendor</option><option>Something else</option></select></div>
+<div class="field"><label for="h-msg">Message</label><span class="hint" id="h-msg-hint">About a lease or payment? Include the lease or well name, and your owner number if you have one.</span><textarea id="h-msg" name="message" aria-describedby="h-msg-hint" required></textarea><span class="err">Please add a short message.</span></div>
 <button class="btn" type="submit">Send message</button>
 <p class="fine">We use your details only to reply. <a href="privacy.html">Privacy policy</a></p>
 </form></div>
 </div></section>
 
-<section class="enamel panel" aria-labelledby="where"><div class="wrap grid" style="row-gap:40px;align-items:start">
+<section class="enamel panel" aria-labelledby="help"><div class="wrap">
+<div class="intro"><h2 id="help">How can we help?</h2>
+<p class="lede">Most people who contact us fall into one of these groups. Pick yours and we'll point you the right way.</p></div>
+<ul class="routes">
+<li><h3>Landowners &amp; royalty owners</h3><p>Update your address, report a change of ownership, or ask about a payment.</p><a href="landowners.html">Landowner help <span aria-hidden="true">&rarr;</span></a></li>
+<li><h3>Buyers &amp; vendors</h3><p>Buy from us or provide services in the field? Tell us who you are and what you offer.</p><a href="contact.html">Send a message <span aria-hidden="true">&rarr;</span></a></li>
+<li><h3>Wells &amp; leases</h3><p>See where we operate, the leases we run, and how to look up any of our wells in the state's records.</p><a href="operations.html">Our operations <span aria-hidden="true">&rarr;</span></a></li>
+</ul>
+</div></section>
+
+<section class="enamel panel" aria-labelledby="where"><div class="wrap grid rg-40 ai-start">
 <div class="c-4">
 <h2 id="where">Where we work</h2>
 <p class="lede">All of our wells are in Caddo Parish, in the oil country west of Shreveport, from the Caddo Lake area south toward Greenwood near the Texas line.</p>
@@ -83,7 +102,7 @@
 </figure></div>
 </div></section>
 
-<section class="enamel panel" aria-labelledby="leases"><div class="wrap grid" style="row-gap:48px">
+<section class="enamel panel" aria-labelledby="leases"><div class="wrap grid rg-48">
 <div class="c-5"><table class="facts">
 <caption>Henergy by the public record</caption>
 <tbody>
@@ -101,7 +120,7 @@
 </div>
 </div></section>
 
-<section class="paint panel seam" aria-labelledby="land"><div class="wrap grid" style="row-gap:32px;align-items:end">
+<section class="paint panel seam" aria-labelledby="land"><div class="wrap grid rg-32 ai-end">
 <div class="c-7">
 <h2 id="land">Own land or royalties near our wells?</h2>
 <p class="lede">If you moved, inherited an interest, or have a question about a payment, start here. We'll tell you what we need and who to talk to.</p>
@@ -112,9 +131,9 @@
 <footer class="tailgate paint"><div class="wrap">
 <div class="grid">
 <div class="c-5"><a class="mark" href="index.html" aria-label="Henergy Oil and Gas, home"><img src="assets/logo-drop.png" alt="" width="120" height="170"><span><b>HENERGY</b><i>Oil &amp; Gas</i></span></a>
-<p style="margin-top:14px">Henergy Oil &amp; Gas LLC<br>Independent oil producer. Office in Benton, Louisiana. Wells in Caddo Parish.</p></div>
-<div class="c-4"><h3>Reach us</h3><ul><li><span class="tbd">Phone number</span></li><li><span class="tbd">Email address</span></li><li><span class="tbd">Mailing address or PO box</span></li></ul></div>
-<div class="c-3"><h3>Pages</h3><ul><li><a href="about.html">About</a></li><li><a href="operations.html">Operations</a></li><li><a href="landowners.html">Landowners</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<p>Henergy Oil &amp; Gas LLC<br>Independent oil producer. Office in Benton, Louisiana. Wells in Caddo Parish.</p></div>
+<div class="c-4"><h2>Reach us</h2><ul><li><span class="tbd">Phone number</span></li><li><span class="tbd">Email address</span></li><li><span class="tbd">Mailing address or PO box</span></li></ul></div>
+<div class="c-3"><h2>Pages</h2><ul><li><a href="about.html">About</a></li><li><a href="operations.html">Operations</a></li><li><a href="landowners.html">Landowners</a></li><li><a href="contact.html">Contact</a></li></ul></div>
 </div>
 <div class="legal"><span>&copy; 2026 Henergy Oil &amp; Gas LLC, a Louisiana limited liability company</span><a href="privacy.html">Privacy policy</a></div>
 </div></footer>
